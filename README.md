@@ -15,6 +15,7 @@
 
 ## 詳細ドキュメント
 
+- [課題提出（回答）](docs/first-submission.md)
 - [要件定義（目的・入力項目・ボード構成・ユースケース）](docs/requirements.md)
 - [画面一覧](docs/screens.md)
 - [技術スタック・非機能要件](docs/tech-stack.md)
